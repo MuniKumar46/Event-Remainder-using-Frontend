@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Reminder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap" role="main" aria-labelledby="app-title">
+    <section class="card" aria-label="Add events">
+      <header>
+        <h1 id="app-title">Event Reminder</h1>
+        <p>Create reminders with date & time — they’ll persist in your browser.</p>
+      </header>
+
+      <form id="addForm" autocomplete="off">
+        <input id="title" type="text" class="grow" placeholder="Event title" required />
+        <input id="datetime" type="datetime-local" />
+        <button id="addBtn" type="button">Add</button>
+        <button id="clearAll" type="button" class="ghost">Clear All</button>
+      </form>
+
+      <div id="list" class="list" aria-live="polite"></div>
+      <div id="empty" class="empty">No reminders yet — add one above ✨</div>
+
+      <footer>
+        Event Reminder © 2025 — Simple, Clean & Offline
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
